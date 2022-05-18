@@ -16,3 +16,5 @@ And an entry to just go into Retroarch
 
 Download link https://github.com/wummle/V90MiyooMods/raw/V1/18052022/V90MiyooMods18052022.ZIP
 
+Overview and video installation guide here: https://www.youtube.com/watch?v=NW6m968jSP0
+
